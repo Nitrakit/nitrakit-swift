@@ -9,7 +9,7 @@ let package = Package(
         .library(name: "NitrakitUI", targets: ["NitrakitUI"]),
     ],
     targets: [
-        .binaryTarget(name: "NitrakitFFI", url: "https://github.com/Nitrakit/nitrakit-swift/releases/download/0.2.0/NitrakitFFI.xcframework.zip", checksum: "ddadc7a4eeaa59ee1fc8320032bcf8268a3163e61f4376d2b0a5dd68e0214b4a"),
+        .binaryTarget(name: "NitrakitFFI", url: "https://github.com/Nitrakit/nitrakit-swift/releases/download/0.2.1/NitrakitFFI.xcframework.zip", checksum: "520d5a2355a23546509d31f67097bf619104a575d61bd16938122880c866ff5e"),
         .target(name: "Nitrakit", dependencies: ["NitrakitFFI"]),
         .target(name: "NitrakitUI", dependencies: ["Nitrakit"]),
     ]
