@@ -10,7 +10,7 @@ In Xcode: **File → Add Package Dependencies**, enter
 `Nitrakit` along). In a `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/Nitrakit/nitrakit-swift", from: "0.2.1")
+.package(url: "https://github.com/Nitrakit/nitrakit-swift", from: "0.2.2")
 ```
 
 - `Nitrakit`: the editor engine API (projects, media, export, license).

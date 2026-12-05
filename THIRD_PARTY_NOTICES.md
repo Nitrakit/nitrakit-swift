@@ -6513,6 +6513,7 @@ limitations under the License.
 ## Apache License 2.0
 
 Used by:
+- wgpu-hal 30.0.1 (https://github.com/gfx-rs/wgpu)
 - allocator-api2 0.2.21 (https://github.com/zakarumych/allocator-api2)
 - alsa 0.11.0 (https://github.com/diwic/alsa-rs)
 - android_system_properties 0.1.6 (https://github.com/nical/android_system_properties)
@@ -6590,7 +6591,6 @@ Used by:
 - wgpu-core-deps-apple 30.0.1 (https://github.com/gfx-rs/wgpu)
 - wgpu-core-deps-windows-linux-android 30.0.1 (https://github.com/gfx-rs/wgpu)
 - wgpu-core 30.0.1 (https://github.com/gfx-rs/wgpu)
-- wgpu-hal 30.0.1 (https://github.com/gfx-rs/wgpu)
 - wgpu-naga-bridge 30.0.1 (https://github.com/gfx-rs/wgpu)
 - wgpu-types 30.0.1 (https://github.com/gfx-rs/wgpu)
 - wgpu 30.0.1 (https://github.com/gfx-rs/wgpu)
